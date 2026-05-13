@@ -1,0 +1,17 @@
+{
+  "targetTitles": [
+    "HRBP",
+    "HRM",
+    "HR Manager",
+    "HR Supervisor",
+    "HR OD",
+    "HR Lead",
+    "HRBP Director"
+  ],
+  "locationIntent": ["Worldwide", "Remote"],
+  "salaryUsdMonthlyMin": 6000,
+  "salaryUsdMonthlyMax": 10000,
+  "postedWithinDaysPreferred": 1,
+  "postedWithinDaysMax": 14,
+  "note": "Build LinkedIn job search URL in browser with these filters; this file is reference only — no auto-apply."
+}

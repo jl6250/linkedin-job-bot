@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.env
+.env.*
+!.env.example
+storage
+logs
+reports
+*.log
+.DS_Store
+assets
+playwright-report
+test-results

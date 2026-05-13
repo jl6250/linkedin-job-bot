@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- 复制为 ~/Library/LaunchAgents/com.linkedin-job-bot.plist 后修改路径与 Node 位置 -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.linkedin-job-bot</string>
+  <key>WorkingDirectory</key>
+  <string>/Users/YOUR_USER/Documents/CursorWorkspaceCompany/linkedin-job-bot</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/node</string>
+    <string>dist/index.js</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/YOUR_USER/Documents/CursorWorkspaceCompany/linkedin-job-bot/logs/launchd.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/YOUR_USER/Documents/CursorWorkspaceCompany/linkedin-job-bot/logs/launchd.err.log</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+  </dict>
+</dict>
+</plist>

@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+dist/
+.env
+playwright-report/
+test-results/
+*.log
+!logs/.gitkeep
+logs/linkedin-scrape-*
+storage/
+reports/*.csv

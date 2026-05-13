@@ -1,0 +1,29 @@
+services:
+  linkedin-job-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: linkedin-job-bot:local
+    container_name: linkedin-job-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      TZ: Asia/Shanghai
+      # 覆盖 .env 里可能误填的 channel（容器无系统 Chrome）
+      PLAYWRIGHT_CHANNEL: ""
+    volumes:
+      # 登录态与去重数据持久化；可整卷拷到另一台机器
+      - bot-storage:/app/storage
+      - bot-reports:/app/reports
+      - bot-logs:/app/logs
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  bot-storage:
+  bot-reports:
+  bot-logs:

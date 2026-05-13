@@ -1,0 +1,36 @@
+{
+  "name": "linkedin-job-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "once": "tsx src/runOnce.ts",
+    "hr:draft": "tsx src/cli/hrPack.ts",
+    "pm2:start": "npm run build && npx pm2 start ecosystem.config.cjs",
+    "pm2:stop": "npx pm2 stop linkedin-job-bot",
+    "pm2:restart": "npx pm2 restart linkedin-job-bot",
+    "pm2:logs": "npx pm2 logs linkedin-job-bot",
+    "pm2:status": "npx pm2 status",
+    "docker:up": "docker compose up -d --build",
+    "docker:logs": "docker compose logs -f --tail=200",
+    "docker:down": "docker compose down"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "playwright": "^1.49.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "pm2": "^5.4.3"
+  }
+}
